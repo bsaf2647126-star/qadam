@@ -1,0 +1,6 @@
+{
+  "name": "Qadam Footwear",
+  "description": "Premium Pakistani footwear e-commerce and wholesale platform featuring locally manufactured leather shoes, athletic sneakers, and international brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
